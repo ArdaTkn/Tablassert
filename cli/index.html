@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -1651,7 +1651,7 @@ YAML configuration file.</p>
 <td>Flag</td>
 <td>No</td>
 <td><code>False</code></td>
-<td>Emit a slim, significant-only graph (drops <code>not_significant</code> edges before resolution)</td>
+<td>Emit a slim, significant-only graph (drops <code>not_significant</code> and <code>negated: true</code> edges before resolution)</td>
 </tr>
 <tr>
 <td><code>--qc</code>, <code>-q</code></td>
@@ -1679,7 +1679,7 @@ YAML configuration file.</p>
 <td>Flag</td>
 <td>No</td>
 <td><code>False</code></td>
-<td>Append the EdgeLinkouts per-edge record URL (<code>https://linkouts.skyelanegoetz.com/edges/{edge_id}</code>, resolved to the final edge id after dedup) to the graph infores entry (<code>rig.source_info.infores_id</code>) in every emitted edge's <code>sources</code> list, so linkouts.skyelanegoetz.com can deep-link each edge; sections declaring <code>provenance.override</code> are untouched; cached under a <code>.linkouts</code> store suffix, never clobbers a full build</td>
+<td>Append the EdgeLinkouts per-edge record URL (<code>https://linkouts.skyelanegoetz.com/edges/{edge_id}</code>, resolved to the final edge id after dedup) to the graph infores entry (<code>rig.source_info.infores_id</code>, or the <code>infores</code> fallback on RIG-less graphs) in every emitted edge's <code>sources</code> list, so linkouts.skyelanegoetz.com can deep-link each edge; sections declaring <code>provenance.override</code> are untouched; cached under a <code>.linkouts</code> store suffix, never clobbers a full build</td>
 </tr>
 </tbody>
 </table>
